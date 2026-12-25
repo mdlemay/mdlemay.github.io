@@ -1,0 +1,8 @@
+---
+layout: project
+title: Epistolary Serenity photo collage generator
+date: 2026-12-24
+summary: Mailing a photo collage with an annual Christmas card helps to avoid the distractions of frequent social media postings. However, sifting through an entire year's worth of photos to find the best ones and then packing them into a tight collage is a daunting task. Epistolary Serenity is a desktop app that helps to alleviate those burdens via image analysis and BRIC layout generation.
+external_link: https://github.com/mdlemay/epistolary_serenity
+permalink: /project/epistolary-serenity/
+---
